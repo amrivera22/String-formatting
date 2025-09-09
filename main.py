@@ -1,0 +1,16 @@
+name = input("Enter your name: ")
+age = int(input("Enter your age: "))
+height = float(input("Enter your height in inches: "))
+favorite_food = input("Enter your favorite food: ")
+savings = float(input("Enter your savings amount: "))
+interest_rate = float(input("Enter your annual interest rate (as a percent): "))
+
+print("\n--- Personal profile ---")
+print("Name: %s" % name)
+print("Age: %d years old" % age)
+print("Height %.2f inches" % height)
+print("Favorite food: %s" % favorite_food)
+print("Savings: $%.2f" % savings)
+print("Annual interest rate: %.1f%%" % interest_rate)
+print("Estimated interest rate: $%.2f" % (savings * interest_rate / 100))
+
